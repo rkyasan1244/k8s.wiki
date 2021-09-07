@@ -1,0 +1,1 @@
+This page is outlined to document the basics of Kubernets and exam preparation for CKAD.
