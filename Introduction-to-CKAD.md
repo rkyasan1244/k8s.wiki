@@ -1,0 +1,1 @@
+This is outlined steps for how to begin with CKAD certification.
